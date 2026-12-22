@@ -6,6 +6,10 @@ pantalla y sonidos.
 
 > Programa gratuito para Windows · en pruebas (beta) · no oficial: no está afiliado a iRacing ni a Garage 61.
 
+![ApexCoachIR en una vuelta real](img/demo.gif)
+
+*Una vuelta real en Monza (Ferrari 296 GT3): cuenta atrás de frenada, resumen de curva, telemetría y delta.*
+
 ## ⬇️ Descargar
 
 1. Ve a **[Releases](https://github.com/madeferro/ApexCoachIR/releases/latest)** y baja `ApexCoachIR-Setup-….exe`.
