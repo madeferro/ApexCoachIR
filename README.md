@@ -24,26 +24,36 @@ ajustes y sesiones se conservan.
 
 ## Qué hace
 
+- **Referencia para ti:** te avisa si en tu carpeta hay otra vuelta que se parece más a cómo conduces.
+
 **Lo que ves (overlays):**
 - **Cuenta atrás de frenada 3-2-1-¡FRENA!** antes de cada frenada de la referencia.
-- **Resumen de curva:** al salir de cada curva, cuánto ganas o pierdes y por qué, separado en frenada, vértice y
-  salida.
+- **Resumen de curva:** al salir de cada curva, cuánto ganas o pierdes y por qué, separado en frenada, entrada,
+  vértice y salida.
 - **Telemetría:** tu freno y tu gas frente a los de la referencia, en directo y congelados al acabar cada curva.
+- **Trazada:** tu línea y la de la referencia en cada curva, con los metros que te separan en el vértice.
 - **Delta** con la vuelta de referencia.
-- **Barras de freno y de gas**, **volante** y aviso de **subviraje / sobreviraje**.
+- **Radar:** por qué lado tienes un coche y cuánto está metido.
+- **Barras de freno y de gas**, **volante** y avisos de **subviraje** y **sobreviraje**, cada uno con su interruptor.
 
 **Lo que oyes:**
 - Pitidos de la cuenta atrás.
 - **«Fiuuu»** justo antes de que acelere la referencia.
 - **Pitidos de presión de freno:** «ti-ti-ti» si pisas de más, «uuuiii» si de menos.
-- Pitido de subviraje / sobreviraje y **voz** con lo principal de cada curva.
+- Pitidos de subviraje y de sobreviraje, y **voz** con el porqué de cada curva.
 
 **Después de la sesión:** informe por curvas y una **ventana de análisis** con todas tus vueltas frente a la
 referencia (delta, velocidad, freno, gas y volante).
 
-| Telemetría | Delta |
+| Resumen de curva | Telemetría |
 |---|---|
-| ![Telemetría](img/telemetria.png) | ![Delta](img/delta.png) |
+| ![Resumen de curva](img/resumen.png) | ![Telemetría](img/telemetria.png) |
+| **Trazada** | **Delta** |
+| ![Trazada](img/trazada.png) | ![Delta](img/delta.png) |
+
+![Radar](img/radar.png)
+
+*Radar: la barra se llena según lo metido que está el coche de al lado.*
 
 ![Análisis](img/analisis.png)
 
