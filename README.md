@@ -31,7 +31,6 @@ ajustes y sesiones se conservan.
 - **Resumen de curva:** al salir de cada curva, cuánto ganas o pierdes y por qué, separado en frenada, entrada,
   vértice y salida.
 - **Telemetría:** tu freno y tu gas frente a los de la referencia, en directo y congelados al acabar cada curva.
-- **Trazada:** tu línea y la de la referencia en cada curva, con los metros que te separan en el vértice.
 - **Delta** con la vuelta de referencia.
 - **Radar:** por qué lado tienes un coche y cuánto está metido.
 - **Barras de freno y de gas**, **volante** y avisos de **subviraje** y **sobreviraje**, cada uno con su interruptor.
@@ -48,8 +47,8 @@ referencia (delta, velocidad, freno, gas y volante).
 | Resumen de curva | Telemetría |
 |---|---|
 | ![Resumen de curva](img/resumen.png) | ![Telemetría](img/telemetria.png) |
-| **Trazada** | **Delta** |
-| ![Trazada](img/trazada.png) | ![Delta](img/delta.png) |
+
+![Delta](img/delta.png)
 
 ![Radar](img/radar.png)
 
