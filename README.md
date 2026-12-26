@@ -29,7 +29,7 @@ ajustes y sesiones se conservan.
 **Lo que ves (overlays):**
 - **Cuenta atrás de frenada 3-2-1-¡FRENA!** antes de cada frenada de la referencia.
 - **Resumen de curva:** al salir de cada curva, cuánto ganas o pierdes y por qué, separado en frenada, entrada,
-  vértice y salida.
+  vértice y salida. Va en su propia ventana, aparte de la cuenta atrás.
 - **Telemetría:** tu freno y tu gas frente a los de la referencia, en directo y congelados al acabar cada curva.
 - **Delta** con la vuelta de referencia.
 - **Radar:** por qué lado tienes un coche y cuánto está metido.
@@ -39,7 +39,7 @@ ajustes y sesiones se conservan.
 - Pitidos de la cuenta atrás.
 - **«Fiuuu»** justo antes de que acelere la referencia.
 - **Pitidos de presión de freno:** «ti-ti-ti» si pisas de más, «uuuiii» si de menos.
-- Pitidos de subviraje y de sobreviraje, y **voz** con el porqué de cada curva.
+- Pitidos de subviraje y de sobreviraje, y **voz** que te dice qué corregir en cada curva («¡Gas antes!»).
 
 **Después de la sesión:** informe por curvas y una **ventana de análisis** con todas tus vueltas frente a la
 referencia (delta, velocidad, freno, gas y volante).
