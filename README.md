@@ -74,7 +74,7 @@ Cada opción tiene un **«?»** al lado que explica qué hace. Para ajustes avan
 ## Requisitos
 
 - Windows 10 u 11 (64 bits) e iRacing.
-- La voz usa la de Windows en español (si no suena, el botón **¿No suena?** explica cómo activarla).
+- La voz va dentro del programa. Si prefieres la de Windows en español y no suena, un botón explica cómo activarla.
 
 ## Problemas y sugerencias
 
