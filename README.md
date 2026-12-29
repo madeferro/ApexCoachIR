@@ -31,7 +31,7 @@ ajustes y sesiones se conservan.
 - **Resumen de curva:** al salir de cada curva, cuánto ganas o pierdes y por qué, separado en frenada, entrada,
   vértice y salida. La parte donde más pierdes sale en grande. Va en su propia ventana.
 - **Telemetría:** tu freno y tu gas frente a los de la referencia, y lo que viene en los próximos 200 m:
-  sus marchas y los metros que faltan para frenar.
+  sus marchas y los metros que faltan para frenar. Al salir de cada curva se congela para que la mires.
 - **Delta** con la vuelta de referencia.
 - **Radar:** por qué lado tienes un coche y cuánto está metido (y un «2» si hay dos en ese lado).
 - **Barras de freno y de gas**, **volante** y avisos de **subviraje** y **sobreviraje**, cada uno con su interruptor.
