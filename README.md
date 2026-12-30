@@ -28,8 +28,8 @@ ajustes y sesiones se conservan.
 
 **Lo que ves (overlays):**
 - **Cuenta atrás de frenada 3-2-1-¡FRENA!** antes de cada frenada de la referencia.
-- **Resumen de curva:** al salir de cada curva, cuánto ganas o pierdes y por qué, separado en frenada, entrada,
-  vértice y salida. La parte donde más pierdes sale en grande. Va en su propia ventana.
+- **Resumen de curva:** al salir de cada curva, cuánto ganas o pierdes y por qué, separado en frenada,
+  vértice y salida. El fallo principal sale en grande. Va en su propia ventana.
 - **Telemetría:** tu freno y tu gas frente a los de la referencia, y lo que viene en los próximos 200 m:
   sus marchas y los metros que faltan para frenar. Al salir de cada curva se congela para que la mires.
 - **Delta** con la vuelta de referencia.
@@ -40,7 +40,8 @@ ajustes y sesiones se conservan.
 - Pitidos de la cuenta atrás.
 - **«Fiuuu»** justo antes de que acelere la referencia.
 - **Pitidos al frenar**, de freno o de velocidad: «ti-ti-ti» si te pasas, «uuuiii» si te quedas corto.
-- Pitidos de subviraje y de sobreviraje, y **voz** que te dice qué corregir en cada curva («¡Entra más rápido!», «¡Gas antes!»).
+- Pitidos de subviraje y de sobreviraje, y **voz** que te dice qué corregir en cada curva y
+  cuánto pierdes («Frenas treinta metros antes. Pierdes medio segundo»), y te lo recuerda la vuelta siguiente.
 - **Ingeniero de carrera** (si lo activas): en carrera te dice cuándo parar, si llegas con la gasolina y si la parada está mal puesta.
 
 **Tu mejor referencia:** un botón junta tu mejor pasada de cada curva, de todas tus sesiones con ese coche y circuito, en
