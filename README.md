@@ -41,7 +41,7 @@ ajustes y sesiones se conservan.
 - **«Fiuuu»** justo antes de que acelere la referencia.
 - **Pitidos al frenar**, de freno o de velocidad: «ti-ti-ti» si te pasas, «uuuiii» si te quedas corto.
 - Pitidos de subviraje y de sobreviraje, y **voz** que te dice qué corregir en cada curva y
-  cuánto pierdes («Frenas treinta metros antes. Pierdes medio segundo»), y te lo recuerda la vuelta siguiente.
+  cuánto pierdes («Frenas muy pronto. Pierdes medio segundo»), y te lo recuerda la vuelta siguiente.
 - **Ingeniero de carrera** (si lo activas): en carrera te dice cuándo parar, si llegas con la gasolina y si la parada está mal puesta.
 
 **Tu mejor referencia:** un botón junta tu mejor pasada de cada curva, de todas tus sesiones con ese coche y circuito, en
