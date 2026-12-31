@@ -42,7 +42,7 @@ ajustes y sesiones se conservan.
 - **Pitidos al frenar**, de freno o de velocidad: «ti-ti-ti» si te pasas, «uuuiii» si te quedas corto.
 - Pitidos de subviraje y de sobreviraje, y **voz** que te dice qué corregir en cada curva y
   cuánto pierdes («Frenas muy pronto. Pierdes medio segundo»), y te lo recuerda la vuelta siguiente.
-- **Ingeniero de carrera** (si lo activas): en carrera te dice cuándo parar, si llegas con la gasolina y si la parada está mal puesta.
+- **Ingeniero de carrera** (si lo activas): en carrera te dice cuándo parar, si llegas con la gasolina y si la parada está mal puesta. Y te avisa de coches parados o accidentes delante, y a cuántos metros.
 
 **Tu mejor referencia:** un botón junta tu mejor pasada de cada curva, de todas tus sesiones con ese coche y circuito, en
 una vuelta que puedes usar como referencia. Y en «Progreso» ves cómo cambia cada curva de un día a otro.
